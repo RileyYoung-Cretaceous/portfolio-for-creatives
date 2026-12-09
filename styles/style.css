@@ -117,6 +117,18 @@
   --color-accent-secondary: #ff057c;
   --color-overlay-primary: rgb(90, 202, 245, 0.6);
   --color-highlight: lemonchiffon;
+  a:link {
+    color: blue;
+  }
+  a:visited {
+    color: purple;
+  }
+  a:hover {
+    color: red;
+  }
+  a:active {
+    color: yellow;
+  }
   --color-fallback: #ff057c; /* Fallback color for glitch effect on 404 page */
   /* Backgrounds */
   --color-bg: #fdfcf0;
