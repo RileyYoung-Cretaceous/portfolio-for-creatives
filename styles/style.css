@@ -1723,6 +1723,15 @@ to keep your styles reusable and consistent.
   }
 }
 
+
+
+@media (max-width: 768px)
+{logo-final.svg{
+  width:80%
+  max-width: 400 px;
+  height: auto;
+}
+}
 /*
 
 ███████ ██ ███    ██
