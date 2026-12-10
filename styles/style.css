@@ -1566,6 +1566,12 @@ to keep your styles reusable and consistent.
     filter: grayscale(0);
   }
 
+  .work-page-grid-item img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
   /* Padding around work grid and project page */
 
   .portfolio,
@@ -1738,3 +1744,33 @@ That’s a wrap, class! 🧑‍🎓✨
 /* 🎉 You made it to the end! */
 /* This is a great place to celebrate your progress, add Easter eggs, or leave notes for your future self. */
 /* Happy coding, and don’t forget to take breaks, stay hydrated, and share your work proudly. 💻✨🎨 */
+
+/* apato animations */
+.dino {
+  animation: float 6s ease-in-out infinite;
+}
+
+@keyframes float {
+  0% {
+    transform: translate(0, 0);
+  }
+  25% {
+    transform: translate(15px, -12px);
+  }
+  50% {
+    transform: translate(0, -20px);
+  }
+  75% {
+    transform: translate(-15px, -12px);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+@media (min-width: 992px) {
+  .dino {
+    transform-origin: center;
+    scale: 1.3;
+  }
+}
