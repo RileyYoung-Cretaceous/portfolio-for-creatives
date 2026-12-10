@@ -297,18 +297,27 @@
     </div>
 
     <script type="text/javascript">
-      myID = document.getElementById("myID");
+            myID = document.getElementById("myID");
 
-      var myScrollFunc = function () {
-        var y = window.scrollY;
-        if (y >= 800) {
-          myID.className = "bottomMenu show";
-        } else {
-          myID.className = "bottomMenu hide";
-        }
-      };
+            var myScrollFunc = function () {
+              var y = window.scrollY;
+              if (y >= 800) {
+                myID.className = "bottomMenu show";
+              } else {
+                myID.className = "bottomMenu hide";
+              }
+            };
 
-      window.addEventListener("scroll", myScrollFunc);
+            .about-image img {
+        animation: bob 3s ease-in-out infinite;
+      }
+
+      @keyframes bob {
+        0%, 100% { transform: translateY(0); }
+        50% { transform: translateY(-15px); }
+      }
+
+            window.addEventListener("scroll", myScrollFunc);
     </script>
   </body>
 </html>
